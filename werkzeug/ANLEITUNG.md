@@ -1,0 +1,23 @@
+# Kurz gestaunt: so entsteht ein Video
+
+Stil: ruhig, schön anzusehen, nebenbei eine überraschende, belegte Tatsache. Kein Quiz, keine Mathe-Aufgaben, keine Fragen zum Mitdenken.
+Format: 1080x1920, 30 fps, 25-35 s, deutsche Untertitel (Bricolage Grotesque), KI-Stimme "Thorsten" (CC0), ruhige selbst erzeugte Musik.
+Erste Sekunde: sofort starkes Bild plus Kernaussage. Text zwischen y=200 und y=1500, rechts 100 px frei.
+
+## Einrichten (Arbeitsordner: stimme/ und staunen/ nebeneinander)
+- Stimme: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-de_DE-thorsten-high.tar.bz2 (in stimme/ entpacken)
+- Spracherkennung zum Prüfen: https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-base.tar.bz2 (in stimme/ entpacken)
+- pip install --break-system-packages piper-tts sherpa-onnx scipy numpy
+- in staunen/: npm i @napi-rs/canvas @fontsource/bricolage-grotesque
+
+## Ablauf (Beispiel in beispiel-feuerwerk/)
+1. say.py (aus stimme/ starten): Sätze sprechen, schreibt l0.wav... und len.json nach staunen/, prüft mit Spracherkennung
+2. plan.py: Zeitplan aus den Satzlängen -> plan.json
+3. audio.py: Stimme + Musik + Geräusche -> audio.wav
+4. node draw.js stills 0 3 6 ... -> stills.jpg ansehen; danach node draw.js render
+5. chk.py: Verständlichkeit im fertigen Ton prüfen
+
+Für jedes Thema wird die Szene in draw.js neu gezeichnet; Untertitel, Stimme und Musik bleiben im selben Stil.
+
+## Bisherige Themen
+- 2026-12-30 Feuerwerk: warum Blau die schwierigste Farbe ist
