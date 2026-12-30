@@ -47,3 +47,12 @@ Für jedes Thema wird die Szene in draw.js neu gezeichnet; Untertitel, Stimme un
 - Bilder: Natur, Muster, Schrift. Keine Propheten, keine Menschen.
 - Keine eigene Auslegung, keine religiösen Urteile, keine reißerischen Aufhänger, keine angeblichen "Wunder"-Beweise.
 - Beim Entwurf den Nutzer ausdrücklich bitten, arabischen Text und Übersetzung zu prüfen.
+
+## Ramadan 2027 (voraussichtlich 8. Februar bis 8. März, Eid al-Fitr um den 9. März; Datum vorher prüfen)
+- 2027-02-07: Ramadan-Video zum Vorabend
+- Während des Ramadan: jedes zweite Video ein Quran-Video nach den Regeln oben, dazwischen normale Themen (tagsüber nicht mit Essen oder Trinken locken)
+
+## Vor jedem Video: Was läuft gerade?
+- Per Websuche schauen, worüber in Deutschland gerade gesprochen wird (Wetter, Himmelsereignisse, Feiertage, Tiere, Wissenschaft, Trends auf TikTok und Instagram).
+- Passt etwas Aktuelles zum ruhigen Stil, geht es dem geplanten Thema vor; das geplante Thema rückt nach hinten. Dem Nutzer den Tausch kurz nennen.
+- Weiterhin tabu: Politik, Unglücke, echte Personen, Gerüchte, fremde Musik, Figuren oder Marken.
