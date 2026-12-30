@@ -26,3 +26,15 @@ Für jedes Thema wird die Szene in draw.js neu gezeichnet; Untertitel, Stimme un
 - 2027-01-01: Schnee und Stille
 - 2027-01-03: Sternschnuppen im Januar (Quadrantiden, Datum und Sichtbarkeit vorher prüfen)
 - 2027-01-05: Polarlichter
+- 2027-01-07: Katzen
+- 2027-01-09: Eisblumen am Fenster
+- 2027-01-11: Leuchten in der Tiefsee
+- 2027-01-13: Der Geruch von Regen
+- 2027-01-15: Pinguine
+- 2027-01-17: Wüstensand
+- 2027-01-19: Blitze
+- 2027-01-21: Vollmond (Datum vorher prüfen)
+- 2027-01-23: Honig
+- 2027-01-25: Wale
+- 2027-01-27: Nebel
+- 2027-01-29: Regenbogen
