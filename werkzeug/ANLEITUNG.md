@@ -24,6 +24,7 @@ Für jedes Thema wird die Szene in draw.js neu gezeichnet; Untertitel, Stimme un
 
 ## Bisherige Themen
 - 2026-12-30 Feuerwerk: warum Blau die schwierigste Farbe ist
+- 2026-12-31 Rätsel: 10 Leute stoßen an, wie oft klirrt es (Skripte in beispiel-raetsel/)
 
 ## Geplante Themen (Vorschläge; bei einem besseren aktuellen Anlass oder schwacher Quellenlage tauschen)
 - 2027-01-01 Staunen: Schnee und Stille
