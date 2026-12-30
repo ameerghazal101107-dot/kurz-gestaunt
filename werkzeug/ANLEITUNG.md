@@ -29,7 +29,7 @@ Für jedes Thema wird die Szene in draw.js neu gezeichnet; Untertitel, Stimme un
 ## Geplante Themen (Vorschläge; bei einem besseren aktuellen Anlass oder schwacher Quellenlage tauschen)
 - 2027-01-01 Staunen: Schnee und Stille
 - 2027-01-03 Staunen: Sternschnuppen im Januar (Quadrantiden, Datum und Sichtbarkeit vorher prüfen)
-- 2027-01-05 Rätsel
+- 2027-01-05 Rätsel: Propheten-Quiz, 7 Fragen auf Deutsch (Regeln unten, Grundlage beispiel-quiz/)
 - 2027-01-07 Quran: Vers über die Natur
 - 2027-01-09 Staunen: Polarlichter
 - 2027-01-11 Rätsel
@@ -48,7 +48,20 @@ Für jedes Thema wird die Szene in draw.js neu gezeichnet; Untertitel, Stimme un
 - Leicht und entspannt, wenig oder keine Mathe: optische Täuschung, Suchbild, Finde den Fehler, Fangfrage, kleine Logik.
 - Eine einzige Frage, kurze Pause zum Schauen (etwa 3-5 Sekunden), Lösung immer im selben Video, schön aufgelöst.
 - Lösung vor dem Rendern nachprüfen: eindeutig und richtig. Eigene Rätsel und eigene Zeichnungen, nichts abkupfern.
-- Keine Rätsel über Religion.
+- Religion nur im Propheten-Quiz mit den folgenden Regeln, sonst keine Rätsel über Religion.
+
+## Quiz-Format (Beispielszene in beispiel-quiz/, bereits vom Nutzer gewünscht)
+- 7 kurze Fragen von leicht bis unmöglich, 60-90 Sekunden, erste Frage in der ersten Sekunde.
+- Vor der Antwort ist das Bild grau, dann 3 Sekunden Countdown, bei der Lösung wird es farbig und bewegt sich. Unten Liste, die sich füllt. "Folgen"-Hinweis kurz vor der letzten Frage.
+- Jede Frage braucht eine eigene, detailreiche Zeichnung in der Qualität der Beispielszene. Keine fremden Videos nachbauen.
+- Auch für Tiere, Länder, Planeten geeignet.
+
+## Regeln für das Propheten-Quiz
+- Jede Antwort im Quran nachprüfen und Sure:Vers im Posttext nennen; nur eindeutige Fragen.
+- Propheten und Engel nie darstellen, auch nicht als Schatten; nur Orte, Tiere, Gegenstände.
+- Zu jedem Namen "Friede sei mit ihm". Keine Musik, nur Naturgeräusche und Ticken. KI-Stimme ist hier erlaubt (Quizfragen, keine Verse).
+- Nutzer beim Entwurf bitten, den Inhalt genau zu prüfen.
+- Beispiel fertig: Musa, das Meer teilt sich (26:63).
 
 ## Regeln für Quran-Videos (gehen den allgemeinen Stilregeln vor)
 - Arabischen Vers wörtlich aus einer verlässlichen Quelle übernehmen und mit einer zweiten vergleichen; Sure und Versnummer im Bild nennen.
