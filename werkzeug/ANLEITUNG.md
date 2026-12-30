@@ -5,7 +5,7 @@ Drei Arten von Videos im Wechsel: Staunen (häufigste), Rätsel, Quran. Alle ruh
 - Rätsel und Quran: siehe eigene Regeln unten.
 Länge: nach Thema, von etwa 30 Sekunden bis 2 Minuten. Rätsel eher 30-45 s. Länger als 1 Minute nur, wenn die Geschichte es trägt: dann mehrere Szenen und alle 5-10 Sekunden ein neues Bild. Datei höchstens etwa 50 MB (bei langen Videos stärker komprimieren).
 Format: 1080x1920, 30 fps, deutsche Untertitel (Bricolage Grotesque), KI-Stimme "Thorsten" (CC0), ruhige selbst erzeugte Musik.
-Erste Sekunde: sofort starkes Bild plus Kernaussage. Text zwischen y=200 und y=1500, rechts 100 px frei.
+Erste Sekunde: sofort starkes Bild plus Kernaussage. Bedienfelder von TikTok frei halten: Text nur zwischen y=200 und y=1600; ab y=850 nach unten darf rechts von x=920 weder Text noch Wichtiges stehen (Herz, Kommentare usw. liegen darüber). Untertitel also schmaler setzen (höchstens etwa 800 px breit, Mitte bei x=500) als im Feuerwerk-Beispiel, dort war der Text zu breit.
 
 ## Einrichten (Arbeitsordner: stimme/ und staunen/ nebeneinander)
 - Stimme: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-de_DE-thorsten-high.tar.bz2 (in stimme/ entpacken)
