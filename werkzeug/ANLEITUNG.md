@@ -21,3 +21,8 @@ Für jedes Thema wird die Szene in draw.js neu gezeichnet; Untertitel, Stimme un
 
 ## Bisherige Themen
 - 2026-12-30 Feuerwerk: warum Blau die schwierigste Farbe ist
+
+## Geplante Themen (Vorschläge; bei einem besseren aktuellen Anlass oder schwacher Quellenlage tauschen)
+- 2027-01-01: Schnee und Stille
+- 2027-01-03: Sternschnuppen im Januar (Quadrantiden, Datum und Sichtbarkeit vorher prüfen)
+- 2027-01-05: Polarlichter
