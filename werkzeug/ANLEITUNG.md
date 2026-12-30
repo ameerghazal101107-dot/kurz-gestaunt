@@ -30,11 +30,20 @@ Für jedes Thema wird die Szene in draw.js neu gezeichnet; Untertitel, Stimme un
 - 2027-01-09: Eisblumen am Fenster
 - 2027-01-11: Leuchten in der Tiefsee
 - 2027-01-13: Der Geruch von Regen
-- 2027-01-15: Pinguine
+- 2027-01-15 (Freitag): Quran-Video, Vers über die Natur (Regeln unten)
 - 2027-01-17: Wüstensand
 - 2027-01-19: Blitze
 - 2027-01-21: Vollmond (Datum vorher prüfen)
 - 2027-01-23: Honig
 - 2027-01-25: Wale
 - 2027-01-27: Nebel
-- 2027-01-29: Regenbogen
+- 2027-01-29 (Freitag): Quran-Video, Vers über die Natur (Regeln unten)
+- Reserve: Pinguine, Regenbogen
+
+## Regeln für Quran-Videos (gehen den allgemeinen Stilregeln vor)
+- Arabischen Vers wörtlich aus einer verlässlichen Quelle übernehmen und mit einer zweiten vergleichen; Sure und Versnummer im Bild nennen.
+- Übersetzung nur aus einer benannten, frei nutzbaren Ausgabe (z. B. Max Henning, 1901); Übersetzer im Bild oder Text nennen.
+- Keine KI-Stimme, weder für die arabische Rezitation noch für die Übersetzung. Nur Text und Naturgeräusche, keine Musik. Echte Rezitation nur mit klarer Erlaubnis zur Nutzung.
+- Bilder: Natur, Muster, Schrift. Keine Propheten, keine Menschen.
+- Keine eigene Auslegung, keine religiösen Urteile, keine reißerischen Aufhänger, keine angeblichen "Wunder"-Beweise.
+- Beim Entwurf den Nutzer ausdrücklich bitten, arabischen Text und Übersetzung zu prüfen.
