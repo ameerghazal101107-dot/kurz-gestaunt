@@ -1,6 +1,8 @@
 # Kurz gestaunt: so entsteht ein Video
 
-Stil: ruhig, schön anzusehen, nebenbei eine überraschende, belegte Tatsache. Kein Quiz, keine Mathe-Aufgaben, keine Fragen zum Mitdenken.
+Drei Arten von Videos im Wechsel: Staunen (häufigste), Rätsel, Quran. Alle ruhig und schön anzusehen.
+- Staunen: nebenbei eine überraschende, belegte Tatsache, nichts zum Mitdenken.
+- Rätsel und Quran: siehe eigene Regeln unten.
 Format: 1080x1920, 30 fps, 25-35 s, deutsche Untertitel (Bricolage Grotesque), KI-Stimme "Thorsten" (CC0), ruhige selbst erzeugte Musik.
 Erste Sekunde: sofort starkes Bild plus Kernaussage. Text zwischen y=200 und y=1500, rechts 100 px frei.
 
@@ -23,22 +25,28 @@ Für jedes Thema wird die Szene in draw.js neu gezeichnet; Untertitel, Stimme un
 - 2026-12-30 Feuerwerk: warum Blau die schwierigste Farbe ist
 
 ## Geplante Themen (Vorschläge; bei einem besseren aktuellen Anlass oder schwacher Quellenlage tauschen)
-- 2027-01-01: Schnee und Stille
-- 2027-01-03: Sternschnuppen im Januar (Quadrantiden, Datum und Sichtbarkeit vorher prüfen)
-- 2027-01-05: Polarlichter
-- 2027-01-07: Katzen
-- 2027-01-09: Eisblumen am Fenster
-- 2027-01-11: Leuchten in der Tiefsee
-- 2027-01-13: Der Geruch von Regen
-- 2027-01-15 (Freitag): Quran-Video, Vers über die Natur (Regeln unten)
-- 2027-01-17: Wüstensand
-- 2027-01-19: Blitze
-- 2027-01-21: Vollmond (Datum vorher prüfen)
-- 2027-01-23: Honig
-- 2027-01-25: Wale
-- 2027-01-27: Nebel
-- 2027-01-29 (Freitag): Quran-Video, Vers über die Natur (Regeln unten)
-- Reserve: Pinguine, Regenbogen
+- 2027-01-01 Staunen: Schnee und Stille
+- 2027-01-03 Staunen: Sternschnuppen im Januar (Quadrantiden, Datum und Sichtbarkeit vorher prüfen)
+- 2027-01-05 Rätsel
+- 2027-01-07 Quran: Vers über die Natur
+- 2027-01-09 Staunen: Polarlichter
+- 2027-01-11 Rätsel
+- 2027-01-13 Staunen: Katzen
+- 2027-01-15 Quran: Vers über die Natur
+- 2027-01-17 Staunen: Eisblumen am Fenster
+- 2027-01-19 Rätsel
+- 2027-01-21 Staunen: Vollmond (Datum vorher prüfen)
+- 2027-01-23 Quran: Vers über die Natur
+- 2027-01-25 Staunen: Leuchten in der Tiefsee
+- 2027-01-27 Rätsel
+- 2027-01-29 Quran: Vers über die Natur
+- Reserve Staunen: Geruch von Regen, Wüstensand, Blitze, Honig, Wale, Nebel, Pinguine, Regenbogen
+
+## Regeln für Rätsel-Videos
+- Leicht und entspannt, wenig oder keine Mathe: optische Täuschung, Suchbild, Finde den Fehler, Fangfrage, kleine Logik.
+- Eine einzige Frage, kurze Pause zum Schauen (etwa 3-5 Sekunden), Lösung immer im selben Video, schön aufgelöst.
+- Lösung vor dem Rendern nachprüfen: eindeutig und richtig. Eigene Rätsel und eigene Zeichnungen, nichts abkupfern.
+- Keine Rätsel über Religion.
 
 ## Regeln für Quran-Videos (gehen den allgemeinen Stilregeln vor)
 - Arabischen Vers wörtlich aus einer verlässlichen Quelle übernehmen und mit einer zweiten vergleichen; Sure und Versnummer im Bild nennen.
@@ -50,7 +58,7 @@ Für jedes Thema wird die Szene in draw.js neu gezeichnet; Untertitel, Stimme un
 
 ## Ramadan 2027 (voraussichtlich 8. Februar bis 8. März, Eid al-Fitr um den 9. März; Datum vorher prüfen)
 - 2027-02-07: Ramadan-Video zum Vorabend
-- Während des Ramadan: jedes zweite Video ein Quran-Video nach den Regeln oben, dazwischen normale Themen (tagsüber nicht mit Essen oder Trinken locken)
+- Während des Ramadan: jedes zweite Video ein Quran-Video nach den Regeln oben, dazwischen Staunen und Rätsel (tagsüber nicht mit Essen oder Trinken locken)
 
 ## Vor jedem Video: Was läuft gerade?
 - Per Websuche schauen, worüber in Deutschland gerade gesprochen wird (Wetter, Himmelsereignisse, Feiertage, Tiere, Wissenschaft, Trends auf TikTok und Instagram).
