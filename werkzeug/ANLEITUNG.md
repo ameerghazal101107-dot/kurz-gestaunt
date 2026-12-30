@@ -3,7 +3,8 @@
 Drei Arten von Videos im Wechsel: Staunen (häufigste), Rätsel, Quran. Alle ruhig und schön anzusehen.
 - Staunen: nebenbei eine überraschende, belegte Tatsache, nichts zum Mitdenken.
 - Rätsel und Quran: siehe eigene Regeln unten.
-Format: 1080x1920, 30 fps, 25-35 s, deutsche Untertitel (Bricolage Grotesque), KI-Stimme "Thorsten" (CC0), ruhige selbst erzeugte Musik.
+Länge: nach Thema, von etwa 30 Sekunden bis 2 Minuten. Rätsel eher 30-45 s. Länger als 1 Minute nur, wenn die Geschichte es trägt: dann mehrere Szenen und alle 5-10 Sekunden ein neues Bild. Datei höchstens etwa 50 MB (bei langen Videos stärker komprimieren).
+Format: 1080x1920, 30 fps, deutsche Untertitel (Bricolage Grotesque), KI-Stimme "Thorsten" (CC0), ruhige selbst erzeugte Musik.
 Erste Sekunde: sofort starkes Bild plus Kernaussage. Text zwischen y=200 und y=1500, rechts 100 px frei.
 
 ## Einrichten (Arbeitsordner: stimme/ und staunen/ nebeneinander)
