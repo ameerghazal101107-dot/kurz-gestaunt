@@ -5,6 +5,14 @@
 Ziel: den Menschen Wissen bringen, ruhig und schön. Nicht immer nur Fragen. Sprache: Arabisch, von rechts nach links, Schrift Cairo.
 Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird über Buffer, nie ohne ausdrückliches Ja des Nutzers. Seit 3.1.2027 werden sonntags alle Videos der Woche gebaut und mit einem Ja freigegeben.
 
+## Neue Bildtechnik ab 3.1.2027 (geht älteren Angaben zum Bild vor)
+
+Vorlage: `werkzeug/beispiel-sternschnuppen-3d/` (zuerst `LIESMICH.md` lesen). Neue Videos mit dieser 3D-Technik bauen, mit eigenen Szenen und eigenem Farbkonzept.
+- **Wissen und Prophetengeschichten:** starker erster Blick, Kamerafahrten, Licht, passende Geräusche. Propheten und Engel nie darstellen, auch nicht als Schatten, Licht oder von hinten.
+- **Quran-Verse:** ruhige Natur in 3D, langsame Kamera, keine Musik, keine Effekte, keine Blitze, keine springenden Wörter. Nur echte Rezitation und Stille. Der Vers steht ruhig und vollständig im Bild.
+- Stimme bleibt: Supertonic 3, Sprecher 9, arabisch, ruhig.
+- Arabische Schrift im neuen Verfahren erst als Standbild prüfen: Verbindung der Buchstaben, Richtung, Vokalzeichen.
+
 ## Vier Arten im Wechsel
 1. Wissen: kurze, überraschende, belegte Dinge (z. B. warum der Ramadan jedes Jahr früher beginnt, warum eine Sure "Die Biene" heißt)
 2. Geschichten der Propheten, kurz erzählt, nur nach Quran mit Stellenangabe
