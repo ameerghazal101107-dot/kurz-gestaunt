@@ -34,8 +34,8 @@ Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird 
 ## Echte Rezitation (Wunsch des Nutzers)
 - Rezitator: Maher al-Muaiqly, Hafs. Aufnahme laut Beschreibung im Studio des König-Fahd-Komplexes entstanden; der Komplex stellt seine Rezitationen zur allgemeinen Nutzung frei. Quelle: https://archive.org/details/mushaf-almuaiqly, Datei je Sure: https://archive.org/download/mushaf-almuaiqly/094.mp3 (Nummer = Sure).
 - Yasser ad-Dosari (Lieblingsrezitator des Nutzers) erst, wenn eine klare Erlaubnis vorliegt; Kontaktformular: https://safwatulqurra.net/contact
-- Woher die Datei kommt (Reihenfolge): 1. Ordner arabisch/rezitation/ (NNN.mp3), 2. direkt von archive.org laden, falls der Nutzer die Seite in seinen Einstellungen freigegeben hat, 3. sonst nicht umgehen (keine fremden Kopien), sondern den Nutzer mit Link um die Datei bitten und bis dahin ein Wissens-Video ohne Vers machen.
-- Dienstags prüfen, ob die Sure für Freitag schon da ist; fehlt sie, im selben Bericht freundlich mit Link darum bitten.
+- Woher die Datei kommt: direkt von archive.org laden (curl -sSL -o NNN.mp3 https://archive.org/download/mushaf-almuaiqly/NNN.mp3). Der Nutzer hat archive.org und *.archive.org am 31.12.2026 in seinen Einstellungen freigegeben; getestet, funktioniert. Die Rezitationsdateien nicht in dieses öffentliche Repository legen.
+- Geht der Download einmal nicht (Status 403): nicht umgehen und keine fremden Kopien nehmen, sondern dem Nutzer sagen, dass er die Freigabe unter claude.ai/settings/capabilities prüfen soll, und ihm den Link zur Datei geben. Bis dahin ein Wissens-Video ohne Vers machen.
 - Nur die Originalaufnahme, nie eine nachgebaute Stimme. Nur zuschneiden und Lautstärke anpassen, keine Effekte, nicht mitten im Vers schneiden, Reihenfolge und Pausen zwischen Versen lassen.
 - Prüfen: Pausen zählen (Basmala + Anzahl der Verse) und jeden Vers mit Whisper (Arabisch) abhören; muss zum Text passen.
 - Wörter einblenden, wenn sie rezitiert werden (Wortanfänge aus dem Spektrogramm). Naturgeräusche während der Rezitation mindestens 18 dB leiser als die Stimme, kein Vogelgesang über dem Vers.
