@@ -16,13 +16,17 @@ Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird 
 - Nutzer bei jedem Entwurf bitten, Inhalt und arabischen Text genau zu prüfen.
 - Bedienfelder von TikTok frei halten: ab y=850 nach unten nichts Wichtiges rechts von x=920.
 
-## Stimme
-- Noch offen: Der Nutzer klärt Programm und Namen der gewünschten KI-Stimme. Bis dahin nur Videos ohne Stimme (Text, Naturgeräusche). Die Testmodelle kareem und dii nicht für Veröffentlichungen verwenden (Lizenz unklar bzw. nicht kommerziell).
+## Stimme (Wunsch des Nutzers: niemand soll lesen müssen)
+- Jeder Text im Bild, der kein Vers ist (Einstieg, Nennung von Sure und Rezitator, Schluss, Wissen, Geschichten), wird vorgelesen: ganz ruhig, warm, langsam, angenehm. Text bleibt zusätzlich im Bild.
+- Stimme: Supertonic 3 (sherpa-onnx, Paket sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2 aus den k2-fsa/sherpa-onnx-Releases, tts-models), Sprecher 9, Sprache ar, Tempo 0.80-0.92. Lizenz OpenRAIL-M: Nutzung erlaubt, Video als KI-erzeugt kennzeichnen (isAiGenerated true).
+- Text mit Vokalzeichen eingeben, mehrere Aufnahmen machen, mit Whisper prüfen, beste nehmen (stimme_auswahl.py).
+- KI-Stimme und Rezitation nie übereinander; nach dem Vers den Nachhall ausklingen lassen. KI-Stimme etwas leiser als die Rezitation.
+- Lehnt der Nutzer die Stimme ab oder wünscht er eine andere, hier eintragen. Die Testmodelle kareem und dii nicht verwenden.
 
 ## Regeln für Quran-Videos (gehen den allgemeinen Stilregeln vor)
 - Arabischen Vers wörtlich aus einer verlässlichen Quelle übernehmen und mit einer zweiten vergleichen; Sure und Versnummer im Bild nennen.
 - Übersetzung nur aus einer benannten, frei nutzbaren Ausgabe (z. B. Max Henning, 1901); Übersetzer im Bild oder Text nennen.
-- Keine KI-Stimme, weder für die arabische Rezitation noch für die Übersetzung. Keine Musik. Vers-Videos mit echter Rezitation, siehe nächster Abschnitt.
+- Keine KI-Stimme für Verse, weder für die arabische Rezitation noch für die Übersetzung; nur für die Texte davor und danach. Keine Musik. Vers-Videos mit echter Rezitation, siehe nächster Abschnitt.
 - Bilder: Natur, Muster, Schrift. Keine Propheten, keine Menschen.
 - Keine eigene Auslegung, keine religiösen Urteile, keine reißerischen Aufhänger, keine angeblichen "Wunder"-Beweise.
 - Beim Entwurf den Nutzer ausdrücklich bitten, arabischen Text und Übersetzung zu prüfen.
@@ -62,11 +66,11 @@ Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird 
 - upload_asset mit raw.githubusercontent.com-Link, dann je Kanal create_post als Entwurf (saveToDraft).
 
 ## Bisherige Videos
-- 2027-01-01 Quran-Vers: Sure 94, Verse 5-6 (Sturm wird Morgen, Baum blüht auf), mit Rezitation: videos/Vers-01-mit-Rezitation.mp4
+- 2027-01-01 Quran-Vers: Sure 94, Verse 5-6 (Sturm wird Morgen, Baum blüht auf), mit Rezitation: videos/Vers-01-mit-Rezitation-und-Stimme.mp4
 
 ## Nächste Themen (Vorschläge)
 - 2027-01-05 Wissen: Warum beginnt der Ramadan jedes Jahr früher?
 - 2027-01-08 Quran-Vers mit Natur
 - 2027-01-12 Geschichte: Yunus im Bauch des Fisches
 - 2027-01-15 Quran-Vers mit Natur
-- 2027-01-19 Quiz (nur mit geklärter Stimme, sonst Wissen: die Sure "Die Biene")
+- 2027-01-19 Quiz oder Wissen: die Sure "Die Biene"

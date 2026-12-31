@@ -2,10 +2,10 @@ const {createCanvas,GlobalFonts}=require('@napi-rs/canvas');const fs=require('fs
 const FA='node_modules/@fontsource/';
 GlobalFonts.registerFromPath(FA+'amiri/files/amiri-arabic-700-normal.woff2','Vers');GlobalFonts.registerFromPath(FA+'amiri/files/amiri-latin-700-normal.woff2','VersL');
 GlobalFonts.registerFromPath(FA+'cairo/files/cairo-arabic-700-normal.woff2','ArMid');GlobalFonts.registerFromPath(FA+'cairo/files/cairo-arabic-900-normal.woff2','ArBig');
-const W=1080,H=1920,FPS=30,END=27;
+const W=1080,H=1920,FPS=30,END=34;
 const V1='فَإِنَّ مَعَ الْعُسْرِ يُسْرًا',V2='إِنَّ مَعَ الْعُسْرِ يُسْرًا';
-const O=42.0-4.4,Z1=[42.20,43.62,44.00,44.87].map(x=>x-O),Z2=[49.84,51.78,52.15,53.05].map(x=>x-O);
-const T={hook:0,hookEnd:3.9,v1:4.6,v2:12.24,ref:17.3,vEnd:22.6,brand:23.1,clear0:5.2,clear1:15.8};
+const O=42.0-6.2,Z1=[42.20,43.62,44.00,44.87].map(x=>x-O),Z2=[49.84,51.78,52.15,53.05].map(x=>x-O);
+const T={hook:0,hookEnd:5.7,v1:6.4,v2:14.04,ref:20.0,vEnd:27.0,brand:27.4,clear0:6.8,clear1:17.6};
 const cv=createCanvas(W,H),c=cv.getContext('2d');
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),p=(t,a,b)=>cl((t-a)/(b-a)),mix=(a,b,k)=>a+(b-a)*k,sm=x=>x*x*(3-2*x),out=x=>1-Math.pow(1-x,3),back=x=>x<=0?0:x>=1?1:1+2.2*Math.pow(x-1,3)+1.2*Math.pow(x-1,2);
 let sd=21;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
@@ -53,8 +53,8 @@ function scene(t){
  // Regen
  const ra=1-sm(p(m,.25,.92));if(ra>0){c.lineCap='round';for(const r of rain){const y=(r.y+t*r.v)%(H+160)-80,x=((r.x-t*r.v*.24)%1400+1400)%1400-150;c.strokeStyle=`rgba(${mix(178,255,m)|0},${mix(198,246,m)|0},${mix(218,225,m)|0},${r.a*ra})`;c.lineWidth=2.6;c.beginPath();c.moveTo(x,y);c.lineTo(x-r.l*.24,y+r.l);c.stroke()}}
  // Voegel und Blueten im Wind
- const bi=p(t,13.5,15.5);if(bi>0){c.strokeStyle=`rgba(24,58,78,${bi*.9})`;c.lineWidth=5;c.lineCap='round';for(let i=0;i<7;i++){const x=1180-(t-13.5)*78-i*52+Math.abs(i-3)*8,y=905+Math.abs(i-3)*26+Math.sin(t*1.7+i)*9,f=10+Math.sin(t*8+i*1.3)*8;c.beginPath();c.moveTo(x-20,y-f);c.quadraticCurveTo(x-7,y-3,x,y);c.quadraticCurveTo(x+7,y-3,x+20,y-f);c.stroke()}}
- const pe=p(t,13,16);if(pe>0)for(const q of petals){const y=780+((q.y+t*q.v)%900),x=((q.x+t*q.v*.9+Math.sin(t*1.4+q.s)*30)%1140+1140)%1140-30;c.save();c.translate(x,y);c.rotate(t*1.2+q.s);c.globalAlpha=pe*.9;c.fillStyle=q.c<.6?'#FFD3DD':'#FFFFFF';c.beginPath();c.ellipse(0,0,q.r,q.r*.55,0,0,7);c.fill();c.restore()}c.globalAlpha=1}
+ const bi=p(t,15.3,17.3);if(bi>0){c.strokeStyle=`rgba(24,58,78,${bi*.9})`;c.lineWidth=5;c.lineCap='round';for(let i=0;i<7;i++){const x=1180-(t-15.3)*78-i*52+Math.abs(i-3)*8,y=905+Math.abs(i-3)*26+Math.sin(t*1.7+i)*9,f=10+Math.sin(t*8+i*1.3)*8;c.beginPath();c.moveTo(x-20,y-f);c.quadraticCurveTo(x-7,y-3,x,y);c.quadraticCurveTo(x+7,y-3,x+20,y-f);c.stroke()}}
+ const pe=p(t,14.8,17.8);if(pe>0)for(const q of petals){const y=780+((q.y+t*q.v)%900),x=((q.x+t*q.v*.9+Math.sin(t*1.4+q.s)*30)%1140+1140)%1140-30;c.save();c.translate(x,y);c.rotate(t*1.2+q.s);c.globalAlpha=pe*.9;c.fillStyle=q.c<.6?'#FFD3DD':'#FFFFFF';c.beginPath();c.ellipse(0,0,q.r,q.r*.55,0,0,7);c.fill();c.restore()}c.globalAlpha=1}
 function tree(t){c.lineCap='round';for(const s of seg){const a=sway(s.x,s.y,t),b=sway(s.x2,s.y2,t);c.strokeStyle=C('#0D1316','#5B3A2A');c.lineWidth=Math.max(2,s.w);c.beginPath();c.moveTo(...a);c.quadraticCurveTo((a[0]+b[0])/2+s.bend,(a[1]+b[1])/2,b[0],b[1]);c.stroke();if(s.w>9){c.strokeStyle=C('#1A2226','#8A5C3E',.7);c.lineWidth=s.w*.28;c.beginPath();c.moveTo(a[0]+s.w*.22,a[1]);c.quadraticCurveTo((a[0]+b[0])/2+s.bend+s.w*.2,(a[1]+b[1])/2,b[0]+s.w*.12,b[1]);c.stroke()}}
  // erst Blaetter, dann Blueten
  for(const q of tips){const k=back(p(t,T.v1+1.6+q.r*5.5,T.v1+2.6+q.r*5.5));if(k<=0)continue;const[x,y]=sway(q.x,q.y,t);c.fillStyle=C('#2E4A38',q.q<.5?'#6DB04F':'#4B9447');for(let j=0;j<3;j++){const a=q.q*6+j*2.1;c.beginPath();c.ellipse(x+Math.cos(a)*11*k,y+Math.sin(a)*11*k,13*k,7*k,a,0,7);c.fill()}}
@@ -72,6 +72,6 @@ function draw(t){m=sm(p(t,T.clear0,T.clear1));c.globalAlpha=1;c.globalCompositeO
  const e=p(t,END-.7,END);if(e){c.globalAlpha=e;c.fillStyle='#0B1F2E';c.fillRect(0,0,W,H);c.globalAlpha=1}}
 if(process.argv[2]==='stills'){const ts=process.argv.slice(3).map(Number),n=ts.length,sh=createCanvas(540*4,960*Math.ceil(n/4)),z=sh.getContext('2d');ts.forEach((t,i)=>{draw(t);z.drawImage(cv,540*(i%4),960*Math.floor(i/4),540,960)});fs.writeFileSync('stills.jpg',sh.toBuffer('image/jpeg',90))}
 else if(process.argv[2]==='voll'){draw(+process.argv[3]);fs.writeFileSync('voll.png',cv.toBuffer('image/png'))}
-else(async()=>{const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgba','-s',`${W}x${H}`,'-r',FPS,'-i','-','-i','audio2.wav','-c:v','libx264','-crf','20','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart','tmp.mp4'],{stdio:['pipe','inherit','inherit']});
+else(async()=>{const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgba','-s',`${W}x${H}`,'-r',FPS,'-i','-','-i','audio3.wav','-c:v','libx264','-crf','20','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart','tmp.mp4'],{stdio:['pipe','inherit','inherit']});
  for(let f=0;f<Math.round(END*FPS);f++){draw(f/FPS);if(!ff.stdin.write(Buffer.from(c.getImageData(0,0,W,H).data.buffer)))await new Promise(r=>ff.stdin.once('drain',r))}
  ff.stdin.end();ff.on('close',x=>{if(!x)fs.renameSync('tmp.mp4','Vers-01-mit-Rezitation.mp4');console.log('exit',x)})})()
