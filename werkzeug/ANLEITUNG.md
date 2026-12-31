@@ -7,12 +7,12 @@ Zwei Arten von Videos im Wechsel: Staunen (häufigste) und Rätsel. Islamische T
 - Rätsel: siehe eigene Regeln unten.
 Länge: nach Thema, von etwa 30 Sekunden bis 2 Minuten. Rätsel eher 30-45 s. Länger als 1 Minute nur, wenn die Geschichte es trägt: dann mehrere Szenen und alle 5-10 Sekunden ein neues Bild. Datei höchstens etwa 50 MB (bei langen Videos stärker komprimieren).
 Rhythmus: ungerade Tage (1. bis 29.), 18:00 Uhr. Seit 3.1.2027 werden sonntags alle Videos der Woche gebaut und vom Nutzer mit einem Ja freigegeben.
-Format: 1080x1920, 30 fps, deutsche Untertitel (Bricolage Grotesque), KI-Stimme "Thorsten" (CC0), ruhige selbst erzeugte Musik.
+Format: 1080x1920, 30 fps, deutsche Untertitel (Bricolage Grotesque), KI-Stimme (siehe „Neue Technik“), ruhige selbst erzeugte Musik.
 Erste Sekunde: sofort starkes Bild plus Kernaussage. Bedienfelder von TikTok frei halten: Text nur zwischen y=200 und y=1600; ab y=850 nach unten darf rechts von x=920 weder Text noch Wichtiges stehen (Herz, Kommentare usw. liegen darüber). Untertitel also schmaler setzen (höchstens etwa 800 px breit, Mitte bei x=500) als im Feuerwerk-Beispiel, dort war der Text zu breit.
 
 ## Neue Technik ab 3.1.2027 (geht älteren Angaben zu Bild und Stimme vor)
 
-Vorlage: `werkzeug/beispiel-sternschnuppen-3d/` (zuerst `LIESMICH.md` lesen). Neue Videos mit dieser 3D-Technik bauen: eigene Szenen, eigenes Farbkonzept, nicht das Sternschnuppen-Video nachbauen. Deutsche Stimme: Supertonic 3, Sprecher 5.
+Vorlage: `werkzeug/beispiel-sternschnuppen-3d/` (zuerst `LIESMICH.md` lesen). Neue Videos mit dieser 3D-Technik bauen: eigene Szenen, eigenes Farbkonzept, nicht das Sternschnuppen-Video nachbauen. Deutsche Stimme: Supertonic 3, Sprecher 5 (vom Nutzer am 31.12.2026 als „perfekt“ bestätigt, nicht mehr wechseln).
 
 ## Einrichten (Arbeitsordner: stimme/ und staunen/ nebeneinander)
 - Stimme: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-de_DE-thorsten-high.tar.bz2 (in stimme/ entpacken)
