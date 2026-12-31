@@ -38,6 +38,10 @@ Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird 
 - 2027-02-07: Ramadan-Video zum Vorabend
 - Während des Ramadan: jedes zweite Video ein Quran-Video nach den Regeln oben, dazwischen Staunen und Rätsel (tagsüber nicht mit Essen oder Trinken locken)
 
+## Verse prüfen (Wunsch des Nutzers)
+- Pflicht vor jedem Vers-Video: Text mit quran.com und dem Paket quran-json vergleichen. Ist quran.ai (offizielles Plugin der Quran Foundation) verbunden, zusätzlich damit prüfen.
+- Ergebnis dem Nutzer nennen: welche Quellen verglichen wurden.
+
 ## Technik (Beispiel in werkzeug/beispiel-vers/)
 - npm i @napi-rs/canvas @fontsource/amiri @fontsource/cairo quran-json; pip: scipy numpy. draw.js (stills / voll / render) zeichnet, audio.py erzeugt Naturgeräusche.
 - Verstext: Paket quran-json zum Nachschlagen, zusätzlich mit quran.com vergleichen. In der Schrift Amiri die übliche Schreibung mit normalem Sukun und Tanwin verwenden; die Sonderzeichen U+06E1 und U+0657 zeigt Amiri falsch an.
