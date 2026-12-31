@@ -1,7 +1,7 @@
 # سؤال ونور (soal.wa.noor): arabischer Kanal mit islamischen Videos
 
 Ziel: den Menschen Wissen bringen, ruhig und schön. Nicht immer nur Fragen. Sprache: Arabisch, von rechts nach links, Schrift Cairo.
-Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird über Buffer, nie ohne ausdrückliches Ja des Nutzers.
+Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird über Buffer, nie ohne ausdrückliches Ja des Nutzers. Seit 3.1.2027 werden sonntags alle Videos der Woche gebaut und mit einem Ja freigegeben.
 
 ## Vier Arten im Wechsel
 1. Wissen: kurze, überraschende, belegte Dinge (z. B. warum der Ramadan jedes Jahr früher beginnt, warum eine Sure "Die Biene" heißt)

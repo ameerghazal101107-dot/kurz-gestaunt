@@ -4,6 +4,7 @@ Zwei Arten von Videos im Wechsel: Staunen (häufigste) und Rätsel. Islamische T
 - Staunen: nebenbei eine überraschende, belegte Tatsache, nichts zum Mitdenken.
 - Rätsel: siehe eigene Regeln unten.
 Länge: nach Thema, von etwa 30 Sekunden bis 2 Minuten. Rätsel eher 30-45 s. Länger als 1 Minute nur, wenn die Geschichte es trägt: dann mehrere Szenen und alle 5-10 Sekunden ein neues Bild. Datei höchstens etwa 50 MB (bei langen Videos stärker komprimieren).
+Rhythmus: ungerade Tage (1. bis 29.), 18:00 Uhr. Seit 3.1.2027 werden sonntags alle Videos der Woche gebaut und vom Nutzer mit einem Ja freigegeben.
 Format: 1080x1920, 30 fps, deutsche Untertitel (Bricolage Grotesque), KI-Stimme "Thorsten" (CC0), ruhige selbst erzeugte Musik.
 Erste Sekunde: sofort starkes Bild plus Kernaussage. Bedienfelder von TikTok frei halten: Text nur zwischen y=200 und y=1600; ab y=850 nach unten darf rechts von x=920 weder Text noch Wichtiges stehen (Herz, Kommentare usw. liegen darüber). Untertitel also schmaler setzen (höchstens etwa 800 px breit, Mitte bei x=500) als im Feuerwerk-Beispiel, dort war der Text zu breit.
 
@@ -22,12 +23,14 @@ Erste Sekunde: sofort starkes Bild plus Kernaussage. Bedienfelder von TikTok fre
 
 Für jedes Thema wird die Szene in draw.js neu gezeichnet; Untertitel, Stimme und Musik bleiben im selben Stil.
 
+Stimme ruhig und langsam (length_scale etwa 1.28-1.4), je Satz mehrere Aufnahmen, beste per Spracherkennung wählen (beispiel-schnee/say.py). Fertigen Ton satzweise prüfen; geht ein Satz in der Musik unter, Musik unter der Stimme weiter absenken oder Satz umformulieren.
+
 ## Bisherige Themen
 - 2026-12-30 Feuerwerk: warum Blau die schwierigste Farbe ist
 - 2026-12-31 Rätsel: 10 Leute stoßen an, wie oft klirrt es (Skripte in beispiel-raetsel/)
+- 2027-01-01 Staunen: Schnee und Stille (Skripte in beispiel-schnee/, gutes Vorbild: ein Dorf, eine Nahaufnahme, zurück ins Dorf; Figur Fuchs)
 
 ## Geplante Themen (Vorschläge; bei einem besseren aktuellen Anlass oder schwacher Quellenlage tauschen)
-- 2027-01-01 Staunen: Schnee und Stille
 - 2027-01-03 Staunen: Sternschnuppen im Januar (Quadrantiden, Datum und Sichtbarkeit vorher prüfen)
 - 2027-01-05 Rätsel: Quiz-Format (Grundlage beispiel-quiz/) zu Tieren, Ländern oder Planeten
 - 2027-01-07 Staunen: Honig
