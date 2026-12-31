@@ -17,7 +17,8 @@ Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird 
 - Bedienfelder von TikTok frei halten: ab y=850 nach unten nichts Wichtiges rechts von x=920.
 
 ## Stimme (Wunsch des Nutzers: niemand soll lesen müssen)
-- Jeder Text im Bild, der kein Vers ist (Einstieg, Nennung von Sure und Rezitator, Schluss, Wissen, Geschichten), wird vorgelesen: ganz ruhig, warm, langsam, angenehm. Text bleibt zusätzlich im Bild.
+- Jeder Text im Bild, der kein Vers ist (Einstieg, Schluss, Wissen, Geschichten), wird vorgelesen: ganz ruhig, warm, langsam, angenehm. Text bleibt zusätzlich im Bild.
+- Ausnahme (Wunsch des Nutzers, 31.12.2026): Sure, Versnummer und Name des Rezitators werden NICHT vorgelesen. Sie stehen nur nach dem Vers etwa 4 Sekunden als Text im Bild und im Posttext.
 - Stimme: Supertonic 3 (sherpa-onnx, Paket sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2 aus den k2-fsa/sherpa-onnx-Releases, tts-models), Sprecher 9, Sprache ar, Tempo 0.80-0.92. Lizenz OpenRAIL-M: Nutzung erlaubt, Video als KI-erzeugt kennzeichnen (isAiGenerated true).
 - Text mit Vokalzeichen eingeben, mehrere Aufnahmen machen, mit Whisper prüfen, beste nehmen (stimme_auswahl.py).
 - KI-Stimme und Rezitation nie übereinander; nach dem Vers den Nachhall ausklingen lassen. KI-Stimme etwas leiser als die Rezitation.
@@ -67,7 +68,7 @@ Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird 
 - upload_asset mit raw.githubusercontent.com-Link, dann je Kanal create_post als Entwurf (saveToDraft).
 
 ## Bisherige Videos
-- 2027-01-01 Quran-Vers: Sure 94, Verse 5-6 (Sturm wird Morgen, Baum blüht auf), mit Rezitation: videos/Vers-01-mit-Rezitation-und-Stimme.mp4
+- 2027-01-01 Quran-Vers: Sure 94, Verse 5-6 (Sturm wird Morgen, Baum blüht auf), mit Rezitation: videos/Vers-01-Sure-94.mp4
 
 ## Nächste Themen (Vorschläge)
 - 2027-01-05 Wissen: Warum beginnt der Ramadan jedes Jahr früher?

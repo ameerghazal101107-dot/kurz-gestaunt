@@ -1,7 +1,7 @@
 import numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter,sosfilt,fftconvolve
-SR=48000;END=34;N=END*SR;rng=np.random.default_rng(8);t=np.arange(N)/SR
+SR=48000;END=30;N=END*SR;rng=np.random.default_rng(8);t=np.arange(N)/SR
 bp=lambda x,a,b:sosfilt(butter(2,[a,b],'band',fs=SR,output='sos'),x);lp=lambda x,f:sosfilt(butter(2,f,'low',fs=SR,output='sos'),x)
 sm=lambda a,b:(lambda k:k*k*(3-2*k))(np.clip((t-a)/(b-a),0,1))
 clear=sm(6.8,17.3);x=np.zeros((N,2))
@@ -25,13 +25,13 @@ def chirp(f0,f1,d,vib=0):
     n=int(d*SR);u=np.arange(n)/SR;k=u/d;f=f0+(f1-f0)*k+vib*np.sin(2*np.pi*28*u);return np.sin(2*np.pi*np.cumsum(f)/SR)*np.sin(np.pi*k)**1.4
 birds=np.zeros((N,2));keep=x.copy();x=np.zeros((N,2))
 tt=19.5
-while tt<33:
+while tt<29:
     pan=rng.uniform(-.8,.8);b=rng.uniform(2400,4300);g=rng.uniform(.03,.09)*min(1,(tt-18.6)/3);kind=rng.integers(3)
     if kind==0:
-        for j in range(rng.integers(3,7)):add(min(tt+j*.12,33.8),chirp(b*1.15,b*.88,.075),g,pan)
+        for j in range(rng.integers(3,7)):add(min(tt+j*.12,29.8),chirp(b*1.15,b*.88,.075),g,pan)
     elif kind==1:
-        for j in range(3):add(min(tt+j*.21,33.6),chirp(b*.85,b*1.12,.15,90),g,pan)
-    else:add(tt,chirp(b*.9,b*1.05,.42,170),g*.8,pan);add(min(tt+.5,33.5),chirp(b*1.1,b*.8,.2),g*.8,pan)
+        for j in range(3):add(min(tt+j*.21,29.6),chirp(b*.85,b*1.12,.15,90),g,pan)
+    else:add(tt,chirp(b*.9,b*1.05,.42,170),g*.8,pan);add(min(tt+.5,29.5),chirp(b*1.1,b*.8,.2),g*.8,pan)
     tt+=rng.uniform(.28,1.0)
 ir=np.stack([rng.normal(size=int(1.4*SR))*np.exp(-np.arange(int(1.4*SR))/SR*4.2) for _ in(0,1)],1);ir/=np.sqrt((ir**2).sum(0))
 birds=x+.45*np.stack([fftconvolve(x[:,c],ir[:,c])[:N] for c in(0,1)],1);y=keep+birds*3.6
@@ -39,7 +39,7 @@ birds=x+.45*np.stack([fftconvolve(x[:,c],ir[:,c])[:N] for c in(0,1)],1);y=keep+b
 # Naturgeraeusche: waehrend der Rezitation weit nach hinten
 y=np.tanh(y*1.2);y/=np.abs(y).max()
 k=sm(5.2,6.2)*(1-sm(19.0,20.4))
-AN=dict(hook=.55,ref=20.6,brand=27.7);ST={}
+AN=dict(hook=.55,brand=23.7);ST={}
 from scipy.signal import resample_poly
 kh=np.zeros(N)
 for n_,a_ in AN.items():
@@ -57,4 +57,4 @@ for a_,s_ in ST.values():
     i=int(a_*SR);d=np.pad(s_,(0,int(.9*SR)));w=np.stack([fftconvolve(d,ir2[:,c])[:len(d)] for c in(0,1)],1);L=min(len(d),N-i);mix[i:i+L]+=(d[:,None]+.16*w)[:L]
 f=int(1.3*SR);mix[-f:]*=np.linspace(1,0,f)[:,None];h=int(.03*SR);mix[:h]*=np.linspace(0,1,h)[:,None]
 print('Spitze',np.abs(mix).max().round(3))
-wavfile.write('a3r.wav',SR,(np.clip(mix,-1,1)*32767).astype('int16'))
+wavfile.write('a4r.wav',SR,(np.clip(mix,-1,1)*32767).astype('int16'))

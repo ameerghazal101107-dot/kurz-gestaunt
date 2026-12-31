@@ -2,10 +2,10 @@ const {createCanvas,GlobalFonts}=require('@napi-rs/canvas');const fs=require('fs
 const FA='node_modules/@fontsource/';
 GlobalFonts.registerFromPath(FA+'amiri/files/amiri-arabic-700-normal.woff2','Vers');GlobalFonts.registerFromPath(FA+'amiri/files/amiri-latin-700-normal.woff2','VersL');
 GlobalFonts.registerFromPath(FA+'cairo/files/cairo-arabic-700-normal.woff2','ArMid');GlobalFonts.registerFromPath(FA+'cairo/files/cairo-arabic-900-normal.woff2','ArBig');
-const W=1080,H=1920,FPS=30,END=34;
+const W=1080,H=1920,FPS=30,END=30;
 const V1='فَإِنَّ مَعَ الْعُسْرِ يُسْرًا',V2='إِنَّ مَعَ الْعُسْرِ يُسْرًا';
 const O=42.0-6.2,Z1=[42.20,43.62,44.00,44.87].map(x=>x-O),Z2=[49.84,51.78,52.15,53.05].map(x=>x-O);
-const T={hook:0,hookEnd:5.7,v1:6.4,v2:14.04,ref:20.0,vEnd:27.0,brand:27.4,clear0:6.8,clear1:17.6};
+const T={hook:0,hookEnd:5.7,v1:6.4,v2:14.04,ref:18.9,vEnd:23.0,brand:23.4,clear0:6.8,clear1:17.6};
 const cv=createCanvas(W,H),c=cv.getContext('2d');
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),p=(t,a,b)=>cl((t-a)/(b-a)),mix=(a,b,k)=>a+(b-a)*k,sm=x=>x*x*(3-2*x),out=x=>1-Math.pow(1-x,3),back=x=>x<=0?0:x>=1?1:1+2.2*Math.pow(x-1,3)+1.2*Math.pow(x-1,2);
 let sd=21;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
@@ -72,6 +72,6 @@ function draw(t){m=sm(p(t,T.clear0,T.clear1));c.globalAlpha=1;c.globalCompositeO
  const e=p(t,END-.7,END);if(e){c.globalAlpha=e;c.fillStyle='#0B1F2E';c.fillRect(0,0,W,H);c.globalAlpha=1}}
 if(process.argv[2]==='stills'){const ts=process.argv.slice(3).map(Number),n=ts.length,sh=createCanvas(540*4,960*Math.ceil(n/4)),z=sh.getContext('2d');ts.forEach((t,i)=>{draw(t);z.drawImage(cv,540*(i%4),960*Math.floor(i/4),540,960)});fs.writeFileSync('stills.jpg',sh.toBuffer('image/jpeg',90))}
 else if(process.argv[2]==='voll'){draw(+process.argv[3]);fs.writeFileSync('voll.png',cv.toBuffer('image/png'))}
-else(async()=>{const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgba','-s',`${W}x${H}`,'-r',FPS,'-i','-','-i','audio3.wav','-c:v','libx264','-crf','20','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart','tmp.mp4'],{stdio:['pipe','inherit','inherit']});
+else(async()=>{const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgba','-s',`${W}x${H}`,'-r',FPS,'-i','-','-i','audio4.wav','-c:v','libx264','-crf','20','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart','tmp.mp4'],{stdio:['pipe','inherit','inherit']});
  for(let f=0;f<Math.round(END*FPS);f++){draw(f/FPS);if(!ff.stdin.write(Buffer.from(c.getImageData(0,0,W,H).data.buffer)))await new Promise(r=>ff.stdin.once('drain',r))}
- ff.stdin.end();ff.on('close',x=>{if(!x)fs.renameSync('tmp.mp4','Vers-01-mit-Rezitation.mp4');console.log('exit',x)})})()
+ ff.stdin.end();ff.on('close',x=>{if(!x)fs.renameSync('tmp.mp4','Vers-01-ohne-Nennung.mp4');console.log('exit',x)})})()
