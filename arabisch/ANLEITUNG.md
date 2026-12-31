@@ -22,10 +22,20 @@ Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird 
 ## Regeln für Quran-Videos (gehen den allgemeinen Stilregeln vor)
 - Arabischen Vers wörtlich aus einer verlässlichen Quelle übernehmen und mit einer zweiten vergleichen; Sure und Versnummer im Bild nennen.
 - Übersetzung nur aus einer benannten, frei nutzbaren Ausgabe (z. B. Max Henning, 1901); Übersetzer im Bild oder Text nennen.
-- Keine KI-Stimme, weder für die arabische Rezitation noch für die Übersetzung. Nur Text und Naturgeräusche, keine Musik. Echte Rezitation nur mit klarer Erlaubnis zur Nutzung.
+- Keine KI-Stimme, weder für die arabische Rezitation noch für die Übersetzung. Keine Musik. Vers-Videos mit echter Rezitation, siehe nächster Abschnitt.
 - Bilder: Natur, Muster, Schrift. Keine Propheten, keine Menschen.
 - Keine eigene Auslegung, keine religiösen Urteile, keine reißerischen Aufhänger, keine angeblichen "Wunder"-Beweise.
 - Beim Entwurf den Nutzer ausdrücklich bitten, arabischen Text und Übersetzung zu prüfen.
+
+## Echte Rezitation (Wunsch des Nutzers)
+- Rezitator: Maher al-Muaiqly, Hafs. Aufnahme laut Beschreibung im Studio des König-Fahd-Komplexes entstanden; der Komplex stellt seine Rezitationen zur allgemeinen Nutzung frei. Quelle: https://archive.org/details/mushaf-almuaiqly, Datei je Sure: https://archive.org/download/mushaf-almuaiqly/094.mp3 (Nummer = Sure).
+- Yasser ad-Dosari (Lieblingsrezitator des Nutzers) erst, wenn eine klare Erlaubnis vorliegt; Kontaktformular: https://safwatulqurra.net/contact
+- Ist archive.org aus der Arbeitsumgebung gesperrt: nicht umgehen, sondern den Nutzer bitten, die Datei der Sure in den Chat zu schicken (Link mitgeben). Ohne Datei den Entwurf zurückstellen und das sagen.
+- Nur die Originalaufnahme, nie eine nachgebaute Stimme. Nur zuschneiden und Lautstärke anpassen, keine Effekte, nicht mitten im Vers schneiden, Reihenfolge und Pausen zwischen Versen lassen.
+- Prüfen: Pausen zählen (Basmala + Anzahl der Verse) und jeden Vers mit Whisper (Arabisch) abhören; muss zum Text passen.
+- Wörter einblenden, wenn sie rezitiert werden (Wortanfänge aus dem Spektrogramm). Naturgeräusche während der Rezitation mindestens 18 dB leiser als die Stimme, kein Vogelgesang über dem Vers.
+- Rezitator im Bild und im Posttext nennen, dazu die Quelle.
+- Beispiel: werkzeug/beispiel-vers-rezitation/ (draw.js, audio.py; Zeitversatz O = Aufnahmezeit minus Videozeit).
 
 ## Regeln für das Propheten-Quiz
 - Jede Antwort im Quran nachprüfen und Sure:Vers im Posttext nennen; nur eindeutige Fragen.
@@ -52,7 +62,7 @@ Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird 
 - upload_asset mit raw.githubusercontent.com-Link, dann je Kanal create_post als Entwurf (saveToDraft).
 
 ## Bisherige Videos
-- 2027-01-01 Quran-Vers: Sure 94, Verse 5-6 (Sturm wird Morgen, Baum blüht auf)
+- 2027-01-01 Quran-Vers: Sure 94, Verse 5-6 (Sturm wird Morgen, Baum blüht auf), mit Rezitation: videos/Vers-01-mit-Rezitation.mp4
 
 ## Nächste Themen (Vorschläge)
 - 2027-01-05 Wissen: Warum beginnt der Ramadan jedes Jahr früher?
