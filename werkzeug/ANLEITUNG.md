@@ -1,5 +1,7 @@
 # Kurz gestaunt: so entsteht ein Video
 
+**Zuerst QUALITAET.md im Hauptordner lesen: Dieser Standard ist Pflicht und geht älteren Angaben zu Bild und Tempo vor.**
+
 Zwei Arten von Videos im Wechsel: Staunen (häufigste) und Rätsel. Islamische Themen laufen seit 31.12.2026 auf einem eigenen arabischen Kanal (Ordner arabisch/), hier also keine Quran-Videos und kein Propheten-Quiz mehr. Alle ruhig und schön anzusehen.
 - Staunen: nebenbei eine überraschende, belegte Tatsache, nichts zum Mitdenken.
 - Rätsel: siehe eigene Regeln unten.
