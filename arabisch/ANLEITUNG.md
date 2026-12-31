@@ -34,7 +34,8 @@ Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird 
 ## Echte Rezitation (Wunsch des Nutzers)
 - Rezitator: Maher al-Muaiqly, Hafs. Aufnahme laut Beschreibung im Studio des König-Fahd-Komplexes entstanden; der Komplex stellt seine Rezitationen zur allgemeinen Nutzung frei. Quelle: https://archive.org/details/mushaf-almuaiqly, Datei je Sure: https://archive.org/download/mushaf-almuaiqly/094.mp3 (Nummer = Sure).
 - Yasser ad-Dosari (Lieblingsrezitator des Nutzers) erst, wenn eine klare Erlaubnis vorliegt; Kontaktformular: https://safwatulqurra.net/contact
-- Ist archive.org aus der Arbeitsumgebung gesperrt: nicht umgehen, sondern den Nutzer bitten, die Datei der Sure in den Chat zu schicken (Link mitgeben). Ohne Datei den Entwurf zurückstellen und das sagen.
+- Woher die Datei kommt (Reihenfolge): 1. Ordner arabisch/rezitation/ (NNN.mp3), 2. direkt von archive.org laden, falls der Nutzer die Seite in seinen Einstellungen freigegeben hat, 3. sonst nicht umgehen (keine fremden Kopien), sondern den Nutzer mit Link um die Datei bitten und bis dahin ein Wissens-Video ohne Vers machen.
+- Dienstags prüfen, ob die Sure für Freitag schon da ist; fehlt sie, im selben Bericht freundlich mit Link darum bitten.
 - Nur die Originalaufnahme, nie eine nachgebaute Stimme. Nur zuschneiden und Lautstärke anpassen, keine Effekte, nicht mitten im Vers schneiden, Reihenfolge und Pausen zwischen Versen lassen.
 - Prüfen: Pausen zählen (Basmala + Anzahl der Verse) und jeden Vers mit Whisper (Arabisch) abhören; muss zum Text passen.
 - Wörter einblenden, wenn sie rezitiert werden (Wortanfänge aus dem Spektrogramm). Naturgeräusche während der Rezitation mindestens 18 dB leiser als die Stimme, kein Vogelgesang über dem Vers.
@@ -70,7 +71,9 @@ Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird 
 
 ## Nächste Themen (Vorschläge)
 - 2027-01-05 Wissen: Warum beginnt der Ramadan jedes Jahr früher?
-- 2027-01-08 Quran-Vers mit Natur
+- 2027-01-08 Quran-Vers mit Natur: Sure 93, Verse 1-5 (Nacht wird Morgen), Datei 093.mp3
 - 2027-01-12 Geschichte: Yunus im Bauch des Fisches
-- 2027-01-15 Quran-Vers mit Natur
+- 2027-01-15 Quran-Vers mit Natur: Sure 91, Verse 1-6 (Sonne, Mond, Tag, Nacht, Himmel, Erde), Datei 091.mp3
 - 2027-01-19 Quiz oder Wissen: die Sure "Die Biene"
+- 2027-01-22 Quran-Vers mit Natur: Sure 88, Verse 17-20 (Kamele, Himmel, Berge, Erde), Datei 088.mp3
+- 2027-01-29 Quran-Vers mit Natur: Sure 78, Verse 6-11 (Erde, Berge, Schlaf, Nacht, Tag), Datei 078.mp3
