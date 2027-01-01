@@ -10,6 +10,10 @@ Rhythmus: ungerade Tage (1. bis 29.), 18:00 Uhr. Seit 3.1.2027 werden sonntags a
 Format: 1080x1920, 30 fps, deutsche Untertitel (Bricolage Grotesque), KI-Stimme (siehe „Neue Technik“), ruhige selbst erzeugte Musik.
 Erste Sekunde: sofort starkes Bild plus Kernaussage. Bedienfelder von TikTok frei halten: Text nur zwischen y=200 und y=1600; ab y=850 nach unten darf rechts von x=920 weder Text noch Wichtiges stehen (Herz, Kommentare usw. liegen darüber). Untertitel also schmaler setzen (höchstens etwa 800 px breit, Mitte bei x=500) als im Feuerwerk-Beispiel, dort war der Text zu breit.
 
+## Hochladen: macht der Nutzer selbst (seit 1.1.2027)
+
+Gilt für beide Kanäle und beide Plattformen und geht allen älteren Angaben zu Metricool, Buffer, Entwürfen und Freigabe vor: **nichts einplanen, nichts posten, keine Entwürfe anlegen.** Nur Videos bauen und schicken, jeweils mit fertigem Text zum Kopieren (auch als `.txt` neben dem Video). Metricool und Buffer nur noch zum Lesen der Zahlen nutzen. Grund: Ein von Hand hochgeladenes TikTok-Video bekam in unter einer Stunde 160 Aufrufe, ein automatisch gepostetes blieb bei 0.
+
 ## Neue Technik ab 3.1.2027 (geht älteren Angaben zu Bild und Stimme vor)
 
 Vorlage: `werkzeug/beispiel-sternschnuppen-3d/` (zuerst `LIESMICH.md` lesen). Neue Videos mit dieser 3D-Technik bauen: eigene Szenen, eigenes Farbkonzept, nicht das Sternschnuppen-Video nachbauen. Deutsche Stimme: Supertonic 3, Sprecher 5 (vom Nutzer am 31.12.2026 als „perfekt“ bestätigt, nicht mehr wechseln).

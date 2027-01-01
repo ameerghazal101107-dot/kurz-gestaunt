@@ -5,6 +5,10 @@
 Ziel: den Menschen Wissen bringen, ruhig und schön. Nicht immer nur Fragen. Sprache: Arabisch, von rechts nach links, Schrift Cairo.
 Rhythmus: dienstags und freitags, 18:00 Uhr Europe/Berlin. Veröffentlicht wird über Buffer, nie ohne ausdrückliches Ja des Nutzers. Seit 3.1.2027 werden sonntags alle Videos der Woche gebaut und mit einem Ja freigegeben.
 
+## Hochladen: macht der Nutzer selbst (seit 1.1.2027)
+
+Gilt für beide Kanäle und beide Plattformen und geht allen älteren Angaben zu Metricool, Buffer, Entwürfen und Freigabe vor: **nichts einplanen, nichts posten, keine Entwürfe anlegen.** Nur Videos bauen und schicken, jeweils mit fertigem Text zum Kopieren (auch als `.txt` neben dem Video). Metricool und Buffer nur noch zum Lesen der Zahlen nutzen. Grund: Ein von Hand hochgeladenes TikTok-Video bekam in unter einer Stunde 160 Aufrufe, ein automatisch gepostetes blieb bei 0.
+
 ## Neue Bildtechnik ab 3.1.2027 (geht älteren Angaben zum Bild vor)
 
 Vorlage: `werkzeug/beispiel-sternschnuppen-3d/` (zuerst `LIESMICH.md` lesen). Neue Videos mit dieser 3D-Technik bauen, mit eigenen Szenen und eigenem Farbkonzept.
