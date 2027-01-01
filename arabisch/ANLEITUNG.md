@@ -13,7 +13,7 @@ Gilt für beide Kanäle und beide Plattformen und geht allen älteren Angaben zu
 
 Vorlagen: `werkzeug/beispiel-sternschnuppen-3d/` und für Verse `arabisch/werkzeug/beispiel-vers-3d/` (zuerst die `LIESMICH.md` lesen). Neue Videos mit dieser 3D-Technik bauen, mit eigenen Szenen und eigenem Farbkonzept.
 - **Wissen und Prophetengeschichten:** starker erster Blick, Kamerafahrten, Licht, passende Geräusche. Propheten und Engel nie darstellen, auch nicht als Schatten, Licht oder von hinten.
-- **Quran-Verse:** ruhige Natur in 3D, langsame Kamera, keine Musik, keine Effekte, keine Blitze, keine springenden Wörter. Nur echte Rezitation und Stille. Der Vers steht ruhig und vollständig im Bild.
+- **Quran-Verse: sofort mit der Rezitation beginnen, kein Satz davor; am Ende eine Frage mit Hinweis auf den Vers mit der Antwort** (Aufbau in `werkzeug/beispiel-vers-3d/LIESMICH.md`, geht älteren Angaben zum Einstieg vor). Ruhige Natur in 3D, langsame Kamera, keine Musik, keine Effekte, keine Blitze, keine springenden Wörter. Nur echte Rezitation und Stille. Der Vers steht ruhig und vollständig im Bild.
 - Stimme bleibt: Supertonic 3, Sprecher 9, arabisch, ruhig.
 - Arabische Schrift im neuen Verfahren erst als Standbild prüfen: Verbindung der Buchstaben, Richtung, Vokalzeichen.
 
