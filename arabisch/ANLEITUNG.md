@@ -11,7 +11,7 @@ Gilt für beide Kanäle und beide Plattformen und geht allen älteren Angaben zu
 
 ## Neue Bildtechnik ab 3.1.2027 (geht älteren Angaben zum Bild vor)
 
-Vorlage: `werkzeug/beispiel-sternschnuppen-3d/` (zuerst `LIESMICH.md` lesen). Neue Videos mit dieser 3D-Technik bauen, mit eigenen Szenen und eigenem Farbkonzept.
+Vorlagen: `werkzeug/beispiel-sternschnuppen-3d/` und für Verse `arabisch/werkzeug/beispiel-vers-3d/` (zuerst die `LIESMICH.md` lesen). Neue Videos mit dieser 3D-Technik bauen, mit eigenen Szenen und eigenem Farbkonzept.
 - **Wissen und Prophetengeschichten:** starker erster Blick, Kamerafahrten, Licht, passende Geräusche. Propheten und Engel nie darstellen, auch nicht als Schatten, Licht oder von hinten.
 - **Quran-Verse:** ruhige Natur in 3D, langsame Kamera, keine Musik, keine Effekte, keine Blitze, keine springenden Wörter. Nur echte Rezitation und Stille. Der Vers steht ruhig und vollständig im Bild.
 - Stimme bleibt: Supertonic 3, Sprecher 9, arabisch, ruhig.
@@ -88,7 +88,7 @@ Vorlage: `werkzeug/beispiel-sternschnuppen-3d/` (zuerst `LIESMICH.md` lesen). Ne
 - 2027-01-05 Wissen: Warum beginnt der Ramadan jedes Jahr früher?
 - 2027-01-08 Quran-Vers mit Natur: Sure 93, Verse 1-5 (Nacht wird Morgen), Datei 093.mp3
 - 2027-01-12 Geschichte: Yunus im Bauch des Fisches
-- 2027-01-15 Quran-Vers mit Natur: Sure 91, Verse 1-6 (Sonne, Mond, Tag, Nacht, Himmel, Erde), Datei 091.mp3
+- 2027-01-15 Quran-Vers: neuen Vers wählen (Sure 91, Verse 1-6 ist seit 2.1.2027 fertig: videos/Vers-02-Sure-91.mp4)
 - 2027-01-19 Quiz oder Wissen: die Sure "Die Biene"
 - 2027-01-22 Quran-Vers mit Natur: Sure 88, Verse 17-20 (Kamele, Himmel, Berge, Erde), Datei 088.mp3
 - 2027-01-29 Quran-Vers mit Natur: Sure 78, Verse 6-11 (Erde, Berge, Schlaf, Nacht, Tag), Datei 078.mp3
