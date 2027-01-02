@@ -42,7 +42,8 @@ Stimme ruhig und langsam (length_scale etwa 1.28-1.4), je Satz mehrere Aufnahmen
 
 ## Geplante Themen (Vorschläge; bei einem besseren aktuellen Anlass oder schwacher Quellenlage tauschen)
 - 2027-01-03 Staunen: Sternschnuppen im Januar (Quadrantiden, Datum und Sichtbarkeit vorher prüfen)
-- 2027-01-05 Rätsel: Quiz-Format (Grundlage beispiel-quiz/) zu Tieren, Ländern oder Planeten
+- 2027-01-02 gebaut: Spiel „Murmelbahn“ mit 3 Leveln (Vorlage beispiel-murmelbahn/); der Nutzer lädt es am 3. oder 4.1. hoch
+- 2027-01-05 Rätsel (gern wieder ein Spiel, siehe unten; oder verschieben, falls die Murmelbahn erst am 4.1. kam): Quiz-Format (Grundlage beispiel-quiz/) zu Tieren, Ländern oder Planeten
 - 2027-01-07 Staunen: Honig
 - 2027-01-09 Staunen: Polarlichter
 - 2027-01-11 Rätsel
@@ -56,6 +57,9 @@ Stimme ruhig und langsam (length_scale etwa 1.28-1.4), je Satz mehrere Aufnahmen
 - 2027-01-27 Rätsel
 - 2027-01-29 Staunen: Regenbogen
 - Reserve Staunen: Geruch von Regen, Blitze, Wale, Nebel
+
+## Spiele (Wunsch des Nutzers vom 2.1.2027)
+Mitmach-Spiele halten wach und bringen Kommentare; eine eigene Reihe auf diesem Kanal, für die Rätsel-Termine bevorzugt. Vorlage und Regeln: beispiel-murmelbahn/LIESMICH.md. Weitere Ideen: Folge dem Glühwürmchen, Was hat sich verändert, Finde den Falschen, Merk dir die Reihenfolge, Schätz mal, Stopp genau in der Mitte. Immer eigene Gestaltung, nichts nachbauen.
 
 ## Regeln für Rätsel-Videos
 - Leicht und entspannt, wenig oder keine Mathe: optische Täuschung, Suchbild, Finde den Fehler, Fangfrage, kleine Logik.
